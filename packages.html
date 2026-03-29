@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TripNest - Packages</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">TripNest</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="packages.html">Packages</a>
+    <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+  </nav>
+</header>
+
+<section class="banner">Enhance Your Trip With Packages</section>
+
+<main>
+<h1>Travel Packages</h1>
+<p>Choose additional packages to make your trip unforgettable:</p>
+
+<section class="trip-list">
+  <div class="trip-card" data-id="pkg1" data-name="Guided City Tour" data-price="200">
+    <h3>Guided City Tour</h3>
+    <p>Price per traveler: $200</p>
+    <label>Travelers: <input type="number" class="quantity-input" min="1" value="1"></label>
+    <button class="add-to-cart">Add to Cart</button>
+  </div>
+  <div class="trip-card" data-id="pkg2" data-name="Adventure Activities" data-price="350">
+    <h3>Adventure Activities</h3>
+    <p>Price per traveler: $350</p>
+    <label>Travelers: <input type="number" class="quantity-input" min="1" value="1"></label>
+    <button class="add-to-cart">Add to Cart</button>
+  </div>
+</section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

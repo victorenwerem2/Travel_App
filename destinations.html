@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TripNest - Destinations</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">TripNest</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="packages.html">Packages</a>
+    <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+  </nav>
+</header>
+
+<section class="banner">Explore Our Destinations</section>
+
+<main>
+<h1>All Destinations</h1>
+<section class="trip-list">
+    <div class="trip-card" data-id="1" data-name="Paris Getaway" data-price="1200">
+      <img src="images/paris‑eiffel.jpg" alt="Paris Getaway">
+      <h3>Paris Getaway</h3>
+      <p>Price per traveler: $1200</p>
+      <label>Travelers: <input type="number" class="quantity-input" min="1" value="1"></label>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="trip-card" data-id="2" data-name="Safari Adventure" data-price="2000">
+      <img src="images/africa‑safari.jpg" alt="Safari Adventure">
+      <h3>Safari Adventure</h3>
+      <p>Price per traveler: $2000</p>
+      <label>Travelers: <input type="number" class="quantity-input" min="1" value="1"></label>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="trip-card" data-id="3" data-name="Beach Escape" data-price="900">
+      <img src="images/tropical‑beach.jpg" alt="Beach Escape">
+      <h3>Beach Escape</h3>
+      <p>Price per traveler: $900</p>
+      <label>Travelers: <input type="number" class="quantity-input" min="1" value="1"></label>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

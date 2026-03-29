@@ -1,0 +1,255 @@
+/* =============================
+   style.css - Professional TripNest
+   ============================= */
+
+/* Reset and global styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* =============================
+   Header & Navigation
+   ============================= */
+header {
+  background-color: #004080;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .logo {
+  font-weight: bold;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+  text-decoration: underline;
+}
+
+/* =============================
+   Banner / Hero Section
+   ============================= */
+.banner {
+  width: 100%;
+  height: 300px; /* slightly shorter for upward shift */
+  background: url('images/banner.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end; /* move text upward */
+  color: white;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.7);
+  font-size: 2.5rem;
+  font-weight: bold;
+  padding-bottom: 20px;
+}
+
+/* =============================
+   Main Content
+   ============================= */
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding-top: -30px; /* shifted upward */
+  padding-bottom: 40px;
+}
+
+h1 {
+  color: #004080;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  margin-top: 0;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+/* =============================
+   Trip / Package Cards
+   ============================= */
+.trip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.trip-card {
+  background: white;
+  border-radius: 10px;
+  width: 280px;
+  text-align: center;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.trip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.trip-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+button {
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  background-color: #004080;
+  color: white;
+  font-weight: 600;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0066cc;
+}
+
+input[type="number"], input[type="text"] {
+  padding: 8px;
+  width: 90%;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* =============================
+   Cart Page
+   ============================= */
+.cart-item {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* =============================
+   Payment Form
+   ============================= */
+.payment-form {
+  max-width: 450px;
+  margin: 20px auto; /* shifted upward */
+  padding: 30px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.payment-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.payment-form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+}
+
+.payment-form button {
+  width: 100%;
+  margin-top: 25px;
+  background-color: #28a745;
+}
+
+.payment-form button:hover {
+  background-color: #218838;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* =============================
+   Confirmation Page
+   ============================= */
+.confirmation {
+  max-width: 750px;
+  margin: 20px auto; /* shifted upward */
+  text-align: center;
+  padding: 30px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.confirmation h1 {
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #f8f8f8;
+}
+
+.total-row {
+  font-weight: bold;
+}
+
+.back-home {
+  margin-top: 25px;
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #004080;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.back-home:hover {
+  background-color: #0066cc;
+}

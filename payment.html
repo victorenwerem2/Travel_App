@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TripNest - Payment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">TripNest</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="packages.html">Packages</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</header>
+
+<section class="banner">Secure Payment</section>
+
+<main>
+<h1>Payment</h1>
+<div class="payment-form">
+  <form id="payment-form">
+    <label>Name on Card<input type="text" id="card-name" required></label>
+    <label>Card Number<input type="text" id="card-number" maxlength="16" required></label>
+    <label>Expiry Date (MM/YY)<input type="text" id="expiry-date" maxlength="5" placeholder="MM/YY" required></label>
+    <label>CVV<input type="text" id="cvv" maxlength="3" required></label>
+    <div class="error" id="payment-error"></div>
+    <button type="submit">Pay Now</button>
+  </form>
+</div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
